@@ -53,7 +53,13 @@ def mostrar_menu(tareas):
             case "1":agregar_tarea(tareas)
             case "2":ver_lista_tareas(tareas)
             case "3":   marcar_tarea_como_completada(tareas)        
-            case "4":   guardar_tareas_en_archivo(tareas)   
+            case "4":   guardar_tareas_en_archivo(tareas)  
+            case "5":
+                print("¡Hasta luego!")
+                break # rompe el ciclo y el programa termina!!!! aqui va esto porque  en la opcion 5 no estaba funcionando bien la opcion de salir
+            case _:
+                print("Opción inválida, intente de nuevo.")
+
                 
             
             
