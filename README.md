@@ -43,6 +43,8 @@ python src/app.py
 
 ## Licencia
 Este proyecto se distribuye bajo la licencia **[MIT / GNU GPLv3]**. Consulta el archivo [LICENSE](LICENSE).
-**¿Por qué elegimos esta licencia?** [Explica en 2 líneas la razón de tu elección.]
+**¿Por qué elegimos esta licencia?** 
+Elegimos la GPL v3 porque queremos que nuestro proyecto siempre sea libre: cualquiera puede usarlo y mejorarlo, pero las mejoras también deben compartirse con la comunidad.
+
 
 ## Autores
